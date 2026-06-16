@@ -21,7 +21,7 @@ class MenuView(ft.Container):
 
         # 🏷️ Títulos del encabezado adaptados al fondo oscuro
         self.titulo = ft.Text(
-            "Panel de Control",
+            "Panel de Administrador",
             size=30,
             weight=ft.FontWeight.BOLD,
             color="white"
